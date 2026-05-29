@@ -1,0 +1,312 @@
+.industriesPage {
+  padding-top: 0;
+  padding-bottom: 6rem;
+  background-color: var(--background);
+}
+
+.heroSection {
+  background-color: var(--bg-dark);
+  color: var(--fg-dark);
+  padding: 12rem 0 6rem 0;
+  margin-top: 0;
+  margin-bottom: 5rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+/* Elegant radial background glow for premium feel */
+.heroSection::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 800px;
+  height: 800px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 70%);
+  pointer-events: none;
+}
+
+.heroContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.heroTag {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.heroTitle {
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 0.95;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  color: #c2cbd3;
+  margin: 0;
+}
+
+.heroTitle span {
+  background: linear-gradient(135deg, #ffffff 30%, #a3b8cc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  max-width: 650px;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 300;
+  margin-top: 1rem;
+}
+
+.introSection {
+  margin-bottom: 5rem;
+}
+
+.introText {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  max-width: 850px;
+  color: var(--foreground);
+  font-weight: 400;
+  border-left: 3px solid var(--foreground);
+  padding-left: 1.5rem;
+}
+
+.gridSection {
+  margin-bottom: 6rem;
+}
+
+.gridContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.gridTitle {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--foreground);
+  letter-spacing: -0.5px;
+}
+
+.industriesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.industryCard {
+  background: white;
+  border: 1px solid var(--border-color);
+  padding: 3rem 2.5rem;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.01);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.industryCard::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--foreground) 0%, rgba(17, 17, 17, 0.4) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.industryCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.06);
+  border-color: var(--foreground);
+}
+
+.industryCard:hover::after {
+  opacity: 1;
+}
+
+.iconContainer {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background-color: var(--bg-gray);
+  color: var(--foreground);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.industryCard:hover .iconContainer {
+  background-color: var(--foreground);
+  color: white;
+}
+
+.icon {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.5;
+}
+
+.cardTitle {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--foreground);
+  font-family: var(--font-outfit), sans-serif;
+  letter-spacing: -0.5px;
+  line-height: 1.3;
+}
+
+.cardDesc {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.cardAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-top: auto;
+  padding-top: 1rem;
+  transition: opacity 0.2s ease;
+}
+
+.cardAction svg {
+  transition: transform 0.2s ease;
+}
+
+.industryCard:hover .cardAction svg {
+  transform: translateX(4px);
+}
+
+.ctaSection {
+  margin-top: 6rem;
+}
+
+.ctaCard {
+  background-color: var(--bg-dark);
+  color: var(--fg-dark);
+  padding: 5rem 4rem;
+  border-radius: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+}
+
+.ctaCard::before {
+  content: "";
+  position: absolute;
+  bottom: -40%;
+  left: -10%;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.02) 0%, rgba(255, 255, 255, 0) 70%);
+  pointer-events: none;
+}
+
+.ctaInfo {
+  max-width: 600px;
+  position: relative;
+  z-index: 2;
+}
+
+.ctaTag {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.ctaTitle {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.1;
+  font-weight: 600;
+  color: #c2cbd3;
+  margin: 0;
+  letter-spacing: -1px;
+}
+
+.ctaDesc {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 1.5rem;
+  font-weight: 300;
+}
+
+.ctaBtn {
+  background-color: var(--fg-dark);
+  color: var(--bg-dark);
+  border: none;
+  padding: 1.2rem 2.5rem;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.ctaBtn:hover {
+  background-color: #c2cbd3;
+  transform: scale(1.03);
+}
+
+@media (max-width: 991px) {
+  .ctaCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.5rem;
+    padding: 4rem 3rem;
+  }
+  
+  .ctaBtn {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroSection {
+    padding-top: 100px;
+    padding-bottom: 4rem;
+  }
+  
+  .industriesGrid {
+    grid-template-columns: 1fr;
+  }
+}

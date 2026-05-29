@@ -1,0 +1,240 @@
+.aboutSection {
+  padding-top: 0;
+  padding-bottom: 6rem;
+  background-color: var(--background);
+}
+
+.heroSection {
+  background-color: var(--bg-dark);
+  color: var(--fg-dark);
+  padding: 12rem 0 6rem 0;
+  margin-top: 0;
+  margin-bottom: 5rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.heroContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.heroTag {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.heroTitle {
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 0.95;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -2px;
+  color: #c2cbd3;
+  margin: 0;
+}
+
+.introSection {
+  margin-bottom: 6rem;
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.introLabel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.introTitle {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.1;
+  font-weight: 600;
+  color: var(--foreground);
+  margin-bottom: 2rem;
+  letter-spacing: -1px;
+}
+
+.introContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--foreground);
+  opacity: 0.9;
+}
+
+.introParagraph {
+  position: relative;
+}
+
+.introParagraphHighlighted {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.6;
+  border-left: 3px solid var(--foreground);
+  padding-left: 1.5rem;
+}
+
+.whySection {
+  margin-bottom: 6rem;
+}
+
+.sectionHeader {
+  margin-bottom: 3.5rem;
+  max-width: 600px;
+}
+
+.sectionTitle {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  line-height: 1.1;
+  font-weight: 600;
+  color: var(--foreground);
+  letter-spacing: -1px;
+}
+
+.whyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.whyCard {
+  background: white;
+  border: 1px solid var(--border-color);
+  padding: 2.5rem;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.whyCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+  border-color: var(--foreground);
+}
+
+.iconContainer {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: var(--bg-gray);
+  color: var(--foreground);
+  transition: all 0.3s ease;
+}
+
+.whyCard:hover .iconContainer {
+  background-color: var(--foreground);
+  color: white;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+.cardTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.cardDesc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.philosophySection {
+  margin-top: 6rem;
+}
+
+.philosophyCard {
+  background-color: var(--bg-dark);
+  color: var(--fg-dark);
+  padding: 4rem;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+}
+
+.philosophyGrid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.philosophyLabel {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.philosophyTitle {
+  font-size: clamp(2rem, 3.5vw, 2.5rem);
+  line-height: 1.1;
+  font-weight: 600;
+  color: #c2cbd3;
+  margin: 0;
+}
+
+.philosophyText {
+  font-size: clamp(1.1rem, 1.8vw, 1.4rem);
+  line-height: 1.6;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.95);
+  margin: 0;
+}
+
+@media (max-width: 991px) {
+  .introGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .philosophyGrid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .philosophyCard {
+    padding: 3rem 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutSection {
+    padding-top: 0;
+  }
+  
+  .heroSection {
+    margin-top: 0;
+    padding-top: 100px;
+    padding-bottom: 4rem;
+  }
+}
