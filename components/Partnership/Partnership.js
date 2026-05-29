@@ -15,7 +15,7 @@ export default function Partnership() {
 
         <div className={styles.contentBlock}>
           <div className={styles.imageContainer}>
-            <Image src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Partnership" fill />
+            <Image src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Partnership" fill sizes="(max-width: 768px) 100vw, 50vw" />
           </div>
           <div className={styles.textContent}>
             <h3 className={styles.blockTitle}>All agency partnership programs come with:</h3>
@@ -39,7 +39,7 @@ export default function Partnership() {
 
         <div className={styles.contentBlock}>
           <div className={styles.imageContainer}>
-            <Image src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Certification" fill />
+            <Image src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Certification" fill sizes="(max-width: 768px) 100vw, 50vw" />
           </div>
           <div className={styles.textContent}>
             <h3 className={styles.blockTitle}>Executive recruitment certification includes all of the above plus:</h3>

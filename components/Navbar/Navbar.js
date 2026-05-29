@@ -62,6 +62,7 @@ export default function Navbar() {
         className={`${styles.menuBtn} ${menuOpen ? styles.menuBtnActive : ""}`}
         onClick={() => setMenuOpen(!menuOpen)}
         aria-label="Toggle Navigation Menu"
+        suppressHydrationWarning
       >
         {menuOpen ? "✕" : "☰"}
       </button>

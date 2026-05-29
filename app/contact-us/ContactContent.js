@@ -85,6 +85,7 @@ function ContactFormInner() {
             placeholder="Your full name"
             required
             autoComplete="name"
+            suppressHydrationWarning
           />
         </div>
 
@@ -99,6 +100,7 @@ function ContactFormInner() {
             placeholder="name@company.com"
             required
             autoComplete="email"
+            suppressHydrationWarning
           />
         </div>
 
@@ -113,6 +115,7 @@ function ContactFormInner() {
             placeholder="+91 XXXXX XXXXX"
             required
             autoComplete="tel"
+            suppressHydrationWarning
           />
         </div>
 
@@ -125,6 +128,7 @@ function ContactFormInner() {
             onChange={(e) => setMessage(e.target.value)}
             placeholder="Provide context regarding your hiring goals, skillset, or inquiries..."
             required
+            suppressHydrationWarning
           ></textarea>
         </div>
 
@@ -132,6 +136,7 @@ function ContactFormInner() {
           type="submit" 
           className={styles.submitBtn}
           disabled={isSubmitting}
+          suppressHydrationWarning
         >
           {isSubmitting ? "Sending..." : "Submit Inquiry"}
         </button>
@@ -156,7 +161,7 @@ export default function ContactContent() {
               Speak with our expert recruiters to discover how our custom-tailored HR consultancy and executive search solutions can support your business objectives.
             </p>
             <Link href="/careers">
-              <button className={styles.heroBtn}>Find Jobs</button>
+              <button className={styles.heroBtn} suppressHydrationWarning>Find Jobs</button>
             </Link>
           </div>
         </section>

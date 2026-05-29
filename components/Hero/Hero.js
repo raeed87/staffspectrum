@@ -73,6 +73,7 @@ export default function Hero() {
         src="/home.webp"
         alt="Staff Spectrum Office Background"
         fill
+        sizes="100vw"
         priority
         className={`${styles.bgImage} ${styles.desktopBg}`}
       />
@@ -80,6 +81,7 @@ export default function Hero() {
         src="/home-mobile.png"
         alt="Staff Spectrum Office Background Mobile"
         fill
+        sizes="100vw"
         priority
         className={`${styles.bgImage} ${styles.mobileBg}`}
       />

@@ -83,13 +83,13 @@ export default function Impact() {
 
           <div className={styles.images}>
             <div className={styles.imageCol}>
-              <Image src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Team meeting" fill />
+              <Image src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Team meeting" fill sizes="(max-width: 768px) 100vw, 33vw" />
             </div>
             <div className={styles.imageCol}>
-              <Image src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Office collaboration" fill />
+              <Image src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Office collaboration" fill sizes="(max-width: 768px) 100vw, 33vw" />
             </div>
             <div className={styles.imageCol}>
-              <Image src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Strategic planning" fill />
+              <Image src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Strategic planning" fill sizes="(max-width: 768px) 100vw, 33vw" />
             </div>
           </div>
         </div>
